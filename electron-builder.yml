@@ -1,0 +1,28 @@
+appId: com.example.personal-accounting
+productName: 个人记账
+copyright: Copyright © 2026
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - out/**/*
+  - resources/**/*
+asar: true
+win:
+  target:
+    - nsis
+    - portable
+  icon: resources/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+mac:
+  target:
+    - dmg
+    - zip
+  icon: resources/icon.png
+  category: public.app-category.finance
+linux:
+  target:
+    - AppImage
+  category: Office
